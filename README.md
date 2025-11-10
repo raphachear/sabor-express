@@ -40,7 +40,7 @@ A ideia é encontrar **as melhores rotas de entrega** e **agrupar pedidos próxi
 O grafo foi gerado automaticamente pelo código e salvo em:
 
 
-Exemplo:
+
 
 ![Grafo de Entregas](outputs/grafo.png)
 
